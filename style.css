@@ -1,0 +1,266 @@
+:root{
+    /* Primary */
+    --Soft-Cyan : hsl(174, 77%, 80%);                    /*(Full Slider Bar)*/
+    --Strong-Cyan : hsl(174, 86%, 45%);                  /*(Slider Backround)*/
+    --Light-GrayishRed : hsl(14, 92%, 95%);              /*(Discount Background)*/
+    --Light-Red : hsl(15, 100%, 70%);                    /*(Discount Text)*/
+    --Pale-Blue : hsl(226, 100%, 87%);                   /*(CTA Text)*/
+    
+    /* Neutral */
+    --White: hsl(0, 0%, 100%);                            /*(Pricing Component Background)*/
+    --Very-PaleBlue: hsl(230, 100%, 99%);                 /*(Main Background)*/
+    --Light-GrayishBlue-slider : hsl(224, 65%, 95%);      /*(Empty Slider Bar)*/
+    --Light-GrayishBlue-toggle : hsl(223, 50%, 87%);      /*(Toggle Background)*/
+    --GrayishBlue : hsl(225, 20%, 60%);                   /*(Text)*/
+    --Dark-Desaturated-Blue : hsl(227, 35%, 25%);         /*(Text & CTA Background)*/
+}
+*,*::before,*::after{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: "Manrope",sans-serif;
+    font-size: 15px;
+    background-color: var(--Very-PaleBlue);
+}
+img{
+    max-width: 100%;
+    display: block;
+}
+.price-component-header{
+    position: relative;
+}
+.bg-pattern,.circles,
+.header-content,
+.price_component-card{
+    position: absolute;
+}
+.bg-pattern{
+    width: 100%;
+    height: 65%;
+    z-index:0;
+    top: 0;
+    left: 0;
+}
+.circles,.header-content{
+    left: 50%;
+    transform: translateX(-50%);
+}
+.circles{
+    z-index: 1;
+    top: 3rem;
+}
+.header-content{
+    top: 5rem;
+    z-index:2;
+    width: 100%;
+    text-align: center;
+}
+.title{
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--Dark-Desaturated-Blue);
+}
+.header-text{
+    margin-top: 10px;
+    color:var(--GrayishBlue);
+    font-weight: 800;
+}
+.price_component-card{
+    height: 100%;
+    position: relative;
+}
+.price-card{
+    position: absolute;
+    width: 500px;
+    top: 32%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index:9999;
+    background-color:var(--White);
+    padding: 3rem;
+    border-radius: 14px;
+    box-shadow:0 0 30px var(--Light-GrayishBlue-toggle);
+}
+.pageview{
+    text-transform: uppercase;
+    font-weight:800;
+    letter-spacing: 1.4px;
+    color: hsl(229, 5%, 55%); 
+}
+.pageview,.plan{
+    gap: 5px;
+}
+.plan-price{
+    font-size: 35px;
+    font-weight: 800;
+    color:var(--Dark-Desaturated-Blue);
+}
+.plan-text{
+    color: var(--GrayishBlue);
+    font-weight: 750;
+    padding-left: 4px;
+}
+.range-wrap{
+    margin:2.5rem 0;
+}
+#myRange{
+    cursor: pointer;
+    width: 100%;
+    background: linear-gradient(
+        to right,
+        var(--Soft-Cyan)50%,
+        var(--Light-GrayishBlue-slider)50%);
+    transition: background 0.3s ease;
+    height:7px;  
+    border-radius: 5px;
+    outline: none;
+    border: none ;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none; 
+}
+input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    appearance: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    box-shadow: 0 15px 30px rgba(0, 255, 231, 0.6);
+    background: url('./images/icon-slider.svg'),var(--Strong-Cyan);
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.3s ease;
+}
+input[type="range"]::-webkit-slider-thumb:hover{
+    transform: scale(1.1);
+    background-color:hsl(174, 75%, 62%);
+}
+input[type="range"]::-moz-range-thumb{
+    -moz-appearance: none;
+    appearance: none;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: none;
+    box-shadow: 0 15px 30px rgba(0, 255, 231, 0.6);
+    background: url(./images/icon-slider.svg),var(--Strong-Cyan);
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.3s ease;
+}
+input[type="range"]::-moz-range-thumb:hover{
+    transform: scale(1.1);
+    background-color:hsl(174, 75%, 62%);
+}
+.card-text{
+    font-weight:580;
+    font-size: 13px;
+    color: hsl(229, 5%, 55%); 
+    word-spacing: 2px;
+}
+.ds-flex{
+    display: flex;
+    align-items: center;
+}
+.card-header,.card-footer{
+    justify-content: space-between;
+}
+.monthly_billing-wrapper{
+    justify-content: flex-end;
+    gap: 14px;
+    padding:0 12px 3rem 0;
+    margin-bottom: 2.3rem;
+    border-bottom: 2px solid var(--Light-GrayishBlue-slider);
+}
+.monthly_billing-btn{
+    height: 22px;
+    width: 45px;
+    border-radius:20px;
+    background-color:var(--Light-GrayishBlue-toggle);
+    position: relative;
+    cursor: pointer;
+    transition:all 0.3s ease;
+}
+.monthly_billing-btn:hover{
+    background-color: var(--Soft-Cyan);
+    transform: scale(1.1);
+}
+.billing-circle{
+    position: absolute;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    top: 50%;
+    left:5px;
+    transform: translateY(-50%);
+    background-color: var(--White);
+    transition: left 0.3s ease;
+}
+.billing-circle.slide-btn{
+    left: 25px;
+}
+.monthly-text.active{
+    color: var(--Strong-Cyan);
+}
+.yearly-text.active{
+    color: var(--Strong-Cyan);
+}
+.discount-text{
+    font-size: 13px;
+    font-weight:580;
+    background-color: var(--Light-GrayishRed);
+    color:var(--Light-Red);
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.minus{
+    display: none;
+}
+.left-content{
+    gap: 1rem;
+    padding: 5px;
+}
+.left-content:nth-child(2){
+    padding-left: 4px;
+}
+.trial-btn{
+    background-color: var(--Dark-Desaturated-Blue);
+    color:var(--Pale-Blue);
+    padding: 10px 40px;
+    border-radius:40px;
+    cursor:pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.trial-btn:hover{
+    color: var(--White);
+    transform: scale(1.03);
+    background-color:hsl(229, 23%, 28%);
+}
+.attribution { 
+    position:absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size:11px; 
+    font-weight:500;
+    text-align: center; 
+    color: var(--Dark-Desaturated-Blue);
+}
+.attribution a {
+    color: var(--Strong-Cyan);
+    text-decoration: none;
+    padding-left:2px;
+    transition: all 0.3s ease;
+}
+.attribution a:hover{
+    color: var(--Dark-Desaturated-Blue);
+    text-decoration: underline;
+}
+

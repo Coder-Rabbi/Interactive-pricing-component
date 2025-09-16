@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+  <title>Frontend Mentor | Interactive pricing component</title>
+
+</head>
+<body>
+
+  <header class="price_component-header">
+
+    <img src="./images/bg-pattern.svg" alt="bg-pattern" class="bg-pattern">
+    <img src="./images/pattern-circles.svg" alt="pattern-circles" class="circles">
+
+    <div class="header-content">
+      <h1 class="title">Simple, traffic-based pricing</h1>
+      <p class="header-text text"> Sign-up for our 30-day trial. No credit card required. </p>
+    </div>
+
+  </header>
+
+  <main class="price_component-card">
+
+    <div class="price-card"> 
+      
+      <div class="card-header ds-flex">
+        <div class="pageview ds-flex">
+          <p class="view-count">100K</p>
+          <p class="view-text">Pageviews</p>      
+        </div>
+
+        <div class="plan ds-flex">
+          <h2 class="plan-price">$16.00</h2>
+          <p class="plan-text">/month</p>
+        </div>     
+      </div>
+    
+      <div class="range-wrap">
+        <input type="range" name="myRange" id="myRange" step="25" min="0" max="100" value="50">
+      </div>
+      
+      <div class="monthly_billing-wrapper ds-flex">       
+        <p class="monthly-text card-text active">Monthly Billing</p>
+        
+        <div class="monthly_billing-btn">
+          <div class="billing-circle"></div>
+        </div>
+        
+        <p class="yearly-text card-text">Yearly Billing </p>
+        <p class="discount-text"><span class="minus">-</span>25% <span class="discount">discount</span></p>
+      </div>
+      
+      <div class="card-footer ds-flex">
+        <div class="footer_left-wrapper">
+          
+          <div class="left-content ds-flex">
+            <img src="./images/icon-check.svg" alt="icon-check">
+            <p class="card-text">Unlimited websites</p>
+          </div>
+
+          <div class="left-content ds-flex">
+            <img src="./images/icon-check.svg" alt="icon-check">
+            <p class="card-text">100% data ownership</p>
+          </div>
+
+          <div class="left-content ds-flex">
+            <img src="./images/icon-check.svg" alt="icon-check">
+            <p class="card-text">Email reports</p>
+          </div>
+ 
+        </div>       
+        <button class="trial-btn">Start my trial</button>      
+      </div>
+    </div>
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"> Frontend Mentor </a>. 
+      Coded by <a href="https://github.com/Coder-Rabbi" target="_blank"> Coder Rabbi </a>.
+    </div>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

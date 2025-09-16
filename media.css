@@ -1,0 +1,107 @@
+@media screen and (max-width:500px) {
+    .circles{
+        height: 130px;
+    }
+    .header-content{
+        padding-inline: 1rem;
+    }
+    .title{
+        font-size: 24px;
+    }
+    .header-text{
+        padding-inline: 3rem;
+        font-size: 14px;
+        font-weight:500;
+    }
+    .price-card{
+        padding:2rem 1.5rem;
+        width: calc(100% - 2rem);
+    }
+    .card-header,.card-footer{
+        flex-direction: column;
+        justify-content: unset;
+    }
+    .pageview{
+        font-size: 12px;
+    }
+    .plan-price{
+        font-size: 28px;
+    }
+    .card-header{
+        gap: 5rem;
+    }
+    .range-wrap{
+        position: absolute;
+        top: 2.5rem;
+        width: calc(100% - 3rem);
+    }
+    .monthly_billing-wrapper{
+        justify-content: center;
+        gap: 10px;
+        padding:0 0 2rem 0;
+        margin:2rem 0 1rem 0;
+    }
+    .discount{
+        display: none;
+    }
+    .minus{
+        display: inline;
+    }
+    .footer_left-wrapper{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .left-content{
+        gap: 10px;
+    }
+    .card-footer{
+        gap: 1.2rem;
+    }
+    .attribution{
+        bottom: 1.5rem;
+    }
+}
+
+@media screen and (max-width:375px) {
+    .circles{
+        top: 2rem;
+    }
+    .header-content{
+        top: 4rem;
+    }
+    .title{
+        font-size: 20px;
+    }
+    .header-text{
+        font-size: 13px;
+        margin-top:8px;
+    }
+    .price-card{
+        top: 28%;
+    }
+    .card-header{
+        gap: 4.5rem;
+    }
+    .plan-price{
+        font-size: 24px;
+    }.range-wrap{
+        top: 2rem;
+    }
+    .monthly_billing-wrapper{
+        gap: 7px;
+        padding: 0;
+        padding-bottom: 25px;
+    }
+    .monthly_billing-wrapper p{
+        font-size: 10px;
+    }
+    .discount-text{
+        padding: 5px;
+    }
+    .attribution{
+        bottom: 1rem;
+    }
+
+    
+}
